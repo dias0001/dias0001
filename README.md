@@ -1,35 +1,33 @@
 # 👋 Olá! Eu sou Luiz Gustavo
 
-### 🌐 Redes & Infraestrutura | Cisco CCNA | Cybersecurity & Blue Team | Linux | Homelab
+### ✈️ Aviation | 🌐 Network Engineering | 🛡️ Cybersecurity | 🐧 Linux | 🤖 AI | 🖥️ Homelab
 
-Profissional de Tecnologia da Informação, certificado **Cisco CCNA**, com formação técnica em TI pelo SENAC-SP, componentes curriculares concluídos na graduação em Redes de Computadores e experiência profissional em operações de redes (NOC) e na indústria aeronáutica.
+Sou profissional da indústria aeronáutica, apaixonado pela aviação, pela engenharia e pela tecnologia.
 
-Minha trajetória combina experiência operacional, fundamentos de redes corporativas, troubleshooting, Linux, virtualização e desenvolvimento de projetos técnicos em laboratório próprio.
+Minha trajetória reúne experiência na fabricação aeronáutica e em operações de redes (NOC), formação técnica em TI pelo SENAC-SP, componentes curriculares concluídos na graduação em Redes de Computadores e certificação Cisco CCNA.
 
-Atualmente, direciono minha evolução profissional para **Segurança de Redes e Defesa Cibernética (Blue Team)**, com foco em monitoramento, análise de logs, SIEM, investigação de incidentes e operações de segurança.
+Atualmente, atuo na indústria aeronáutica e dedico parte do meu tempo ao estudo, à pesquisa e ao desenvolvimento de projetos tecnológicos. Curso pós-graduação em **Defesa Cibernética — Blue Team Operations**, pela TI Academy + Anhanguera, e mantenho estudos em Linux, Cisco CCNP Enterprise e Next Generation SOC.
 
-Sou estudante de pós-graduação em **Defesa Cibernética — Blue Team Operations**, pela TI Academy + Anhanguera, e mantenho estudos complementares em Linux, Cisco CCNP Enterprise e Next Generation SOC.
-
-> **Filosofia de aprendizado:** Estudar. Compreender. Praticar. Documentar. Compartilhar.
+**A aviação é minha profissão e minha paixão. A tecnologia é também uma jornada permanente de aprendizado, pesquisa e desenvolvimento.**
 
 ---
 
-## 🎯 Objetivo Profissional
+## 🎯 Propósito e Desenvolvimento Contínuo
 
-Consolidar minha carreira em **Infraestrutura de TI, Segurança de Redes e Cybersecurity**, com evolução para atividades de SOC e Blue Team.
+Conciliar minha trajetória na aviação com o aprofundamento em engenharia de redes, infraestrutura computacional, segurança cibernética e inteligência artificial, transformando conhecimento em projetos práticos.
 
-Áreas de interesse:
+### Áreas de interesse e pesquisa
 
-- Security Operations Center (SOC).
-- Monitoramento e investigação de eventos de segurança.
-- Administração de redes corporativas.
-- Firewalls, VPNs e controle de acesso.
-- Linux e infraestrutura de servidores.
-- SIEM, SOAR e inteligência de ameaças.
-- Troubleshooting e análise de tráfego.
-- Automação e inteligência artificial aplicada à infraestrutura.
+- Engenharia de redes, roteamento, switching e troubleshooting.
+- Cybersecurity, SOC, Blue Team, SIEM, SOAR e inteligência de ameaças.
+- Linux, administração de servidores e virtualização.
+- Emulação de redes, firewalls, VPNs e controle de acesso.
+- Monitoramento, observabilidade e investigação de eventos.
+- Automação, programação e inteligência artificial local.
+- Aplicações tecnológicas voltadas à indústria aeronáutica.
+- Documentação técnica autoral e projetos educacionais.
 
-**Meu diferencial:** unir experiência prática em NOC, certificação Cisco CCNA, conhecimentos de infraestrutura e documentação técnica autoral.
+Meu homelab conecta essas áreas em um ambiente de experimentação e aprendizado contínuo.
 
 ---
 
@@ -99,8 +97,6 @@ Especialização voltada à defesa cibernética, segurança de redes, gestão de
 
 Os conhecimentos adquiridos são registrados progressivamente em repositório privado no GitHub, com anotações autorais, análises técnicas e correlação entre conceitos.
 
-**Metodologia:** Estudar. Compreender. Praticar. Documentar. Compartilhar.
-
 > **Última atualização:** 21/11/2026.  
 > O progresso corresponde às informações apresentadas no ambiente acadêmico nessa data. As disciplinas futuras seguem o calendário de liberação da instituição.
 
@@ -146,6 +142,22 @@ Formação técnica em sistemas aeronáuticos, estruturas, inspeções, manuten�
 
 ## 💼 Experiência Profissional
 
+### ✈️ Latecoere Brasil
+
+**Structural Sealing Technician | Maio de 2026 — Atual**
+
+Atuação na indústria aeronáutica, em processos de fabricação e acabamento de componentes da família Embraer EMB-170/190.
+
+Principais responsabilidades:
+
+- Selagem estrutural e retrabalhos.
+- Pintura, retoques e acabamento.
+- Apoio às atividades de finalização.
+- Cumprimento de procedimentos técnicos e requisitos de qualidade.
+- Segurança operacional e rastreabilidade de processos.
+
+Minha experiência na aviação reforça valores que também considero fundamentais em TI: **disciplina técnica, documentação, confiabilidade, segurança e responsabilidade operacional**.
+
 ### 🌐 Operações de Redes — NOC
 
 **Pro Networks | Dezembro de 2025 a Maio de 2026**
@@ -166,50 +178,40 @@ Principais atividades e tecnologias:
 
 **Relação com Cybersecurity:** a experiência em NOC fornece fundamentos importantes para análise de eventos, correlação de informações, investigação e resposta operacional.
 
-### ✈️ Latecoere Brasil
-
-**Structural Sealing Technician | Maio de 2026 — Atual**
-
-Atuação na indústria aeronáutica, em processos de fabricação e acabamento de componentes da família Embraer EMB-170/190.
-
-Principais responsabilidades:
-
-- Selagem estrutural e retrabalhos.
-- Pintura, retoques e acabamento.
-- Apoio às atividades de finalização.
-- Cumprimento de procedimentos técnicos e requisitos de qualidade.
-- Segurança operacional e rastreabilidade de processos.
-
-Minha experiência na aviação reforça valores que também considero fundamentais em TI: **disciplina técnica, documentação, confiabilidade, segurança e responsabilidade operacional**.
-
 ---
 
-## 🖥️ Homelab — Infraestrutura de Estudos
+## 🖥️ Advanced Technology Homelab
 
-Mantenho um ambiente próprio para experimentação, estudos e validação de tecnologias de redes, Linux e segurança.
+Laboratório pessoal de engenharia, pesquisa e desenvolvimento tecnológico, dedicado à experimentação, integração e validação de tecnologias em ambientes controlados.
 
-### 🔧 Infraestrutura
+### Infraestrutura existente
 
 - Servidor Dell com Proxmox VE.
+- Estação de trabalho AMD Ryzen com GPU dedicada.
 - Máquinas virtuais Ubuntu Server e Kali Linux.
-- EVE-NG para simulação de topologias.
-- PNETLab e Cisco Packet Tracer.
-- Docker e ambientes virtualizados.
-- Equipamentos físicos de rede.
-- VMware Workstation em atividades de laboratório.
+- EVE-NG e PNETLab para emulação de redes; Cisco Packet Tracer para simulação.
+- Docker, VMware Workstation e equipamentos físicos de rede.
 
-### 🎯 Objetivos do homelab
+### Linhas de desenvolvimento
 
-- Consolidar conhecimentos de redes corporativas.
-- Estudar Linux e administração de servidores.
-- Reproduzir cenários de troubleshooting.
-- Desenvolver laboratórios de segurança defensiva.
-- Explorar monitoramento e análise de logs.
-- Documentar configurações, resultados e limitações.
+- Network Engineering Lab.
+- Linux & Server Infrastructure Lab.
+- Cybersecurity & Blue Team Lab.
+- Network Monitoring & Observability Lab.
+- Automation & Software Development Lab.
+- Artificial Intelligence Lab.
+- Aviation Technology Research.
 
-**Segurança:** os experimentos de Cybersecurity são destinados a ambientes controlados, isolados e autorizados.
+### Roadmap de infraestrutura
 
-Projetos planejados não são apresentados como implantações concluídas.
+- [ ] Auditar hardware, armazenamento, máquinas virtuais e backups.
+- [ ] Avaliar a distribuição de cargas entre servidor e estação de trabalho.
+- [ ] Organizar imagens virtuais de equipamentos, respeitando licenças.
+- [ ] Validar plataformas de emulação e integração de serviços.
+- [ ] Planejar segmentação, monitoramento e laboratórios defensivos.
+- [ ] Documentar arquitetura, testes, evidências e limitações.
+
+**Segurança:** os experimentos são realizados exclusivamente em ambientes controlados, isolados e autorizados. Projetos planejados não são apresentados como implantações concluídas.
 
 ---
 
@@ -287,7 +289,7 @@ Estudos direcionados ao **CCNP Enterprise**, com foco em ENCOR e ENARSI.
 - Troubleshooting.
 - Segurança e fundamentos de automação.
 
-Os estudos incluem revisão teórica, análise de protocolos e laboratórios documentados.
+Os estudos incluem revisão teórica, análise de protocolos e laboratórios documentados, além do curso CCNP Enterprise: Advanced Routing (v9) da Cisco Networking Academy, em andamento.
 
 ---
 
@@ -408,7 +410,7 @@ A documentação respeita as condições de uso dos materiais estudados e a conf
 
 ---
 
-## 📈 Roadmap Profissional
+## 📈 Roadmap de Desenvolvimento Tecnológico
 
 ### 🎯 2026 — Consolidação Técnica
 
@@ -437,7 +439,7 @@ A documentação respeita as condições de uso dos materiais estudados e a conf
 
 ## 📚 Diário de Estudos e Laboratórios
 
-Este GitHub representa minha evolução técnica e profissional.
+Este GitHub representa minha evolução técnica, meus projetos pessoais e meu compromisso com o aprendizado contínuo.
 
 A documentação busca registrar não apenas resultados, mas também o processo de aprendizagem:
 
@@ -451,9 +453,9 @@ Meu objetivo é construir uma base de conhecimento reutilizável para revisão, 
 
 ---
 
-## 📫 Contato
+## 📫 Conexões e Compartilhamento de Conhecimento
 
-Estou aberto a conexões profissionais, troca de conhecimentos e oportunidades em Redes, Infraestrutura de TI e Cybersecurity.
+Estou aberto a conexões profissionais e à troca de conhecimentos sobre aviação, engenharia de redes, infraestrutura, cybersecurity e inteligência artificial.
 
 - **GitHub:** [github.com/dias0001](https://github.com/dias0001)
 - **LinkedIn:** www.linkedin.com/in/luiz-gustavo-chaves-dias
@@ -461,7 +463,7 @@ Estou aberto a conexões profissionais, troca de conhecimentos e oportunidades e
 
 ---
 
-## ✈️ Gratidão e Compromisso Profissional
+## ✈️ Aviação — Minha Trajetória e Paixão
 
 Tenho orgulho da minha trajetória na indústria aeronáutica e da oportunidade de contribuir com a Latecoere Brasil.
 
@@ -471,7 +473,9 @@ Acredito que experiência, disciplina e conhecimento técnico são fundamentais 
 
 ---
 
-### 💡 Filosofia
+### 💡 Aviation & Technology
+
+Duas paixões. Uma jornada de aprendizado contínuo.
 
 **Estudar. Compreender. Praticar. Documentar. Compartilhar.**
 
