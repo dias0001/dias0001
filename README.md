@@ -66,19 +66,19 @@ Especialização voltada à defesa cibernética, segurança de redes, gestão de
 
 #### 📚 Grade curricular e progresso acadêmico
 
-| Disciplina | Início | Situação | Progresso |
-|---|---|---|---|
-| Ambientação | 12/11/2026 | ✅ Concluída | 100% |
-| Fundamentos de Defesa Cibernética e Gestão de Riscos | 13/11/2026 | 🔄 Em andamento | 50% |
-| Segurança em Redes de Computadores | 13/12/2026 | 🔒 Aguardando liberação | — |
-| Ética, Governança e Segurança de Dados | 12/01/2027 | 🔒 Aguardando liberação | — |
-| Segurança em Cloud Computing | 11/02/2027 | 🔒 Aguardando liberação | — |
-| Cyber Threat Intelligence, OSINT e OPSEC | 13/03/2027 | 🔒 Aguardando liberação | — |
-| SIEM, Logging e Detection Engineering | 12/04/2027 | 🔒 Aguardando liberação | — |
-| Forense Computacional e Network Forensics | 12/05/2027 | 🔒 Aguardando liberação | — |
-| Threat Hunting e Incident Response | 11/06/2027 | 🔒 Aguardando liberação | — |
-| Malware Analysis e Hardening Defensivo | 11/07/2027 | 🔒 Aguardando liberação | — |
-| Cloud Security, Purple Team e IA Aplicada à Segurança | 10/08/2027 | 🔒 Aguardando liberação | — |
+| Disciplina | Início | Situação | Progresso | Nota |
+|---|---|---|---|---|
+| Ambientação | 12/11/2026 | ✅ Concluída | 100% | — |
+| Fundamentos de Defesa Cibernética e Gestão de Riscos | 13/11/2026 | ✅ Concluída | 100% | 10,0 |
+| Segurança em Redes de Computadores | 13/12/2026 | 🔒 Aguardando liberação | — | — |
+| Ética, Governança e Segurança de Dados | 12/01/2027 | 🔒 Aguardando liberação | — | — |
+| Segurança em Cloud Computing | 11/02/2027 | 🔒 Aguardando liberação | — | — |
+| Cyber Threat Intelligence, OSINT e OPSEC | 13/03/2027 | 🔒 Aguardando liberação | — | — |
+| SIEM, Logging e Detection Engineering | 12/04/2027 | 🔒 Aguardando liberação | — | — |
+| Forense Computacional e Network Forensics | 12/05/2027 | 🔒 Aguardando liberação | — | — |
+| Threat Hunting e Incident Response | 11/06/2027 | 🔒 Aguardando liberação | — | — |
+| Malware Analysis e Hardening Defensivo | 11/07/2027 | 🔒 Aguardando liberação | — | — |
+| Cloud Security, Purple Team e IA Aplicada à Segurança | 10/08/2027 | 🔒 Aguardando liberação | — | — |
 
 #### 🎯 Competências em desenvolvimento
 
@@ -97,8 +97,8 @@ Especialização voltada à defesa cibernética, segurança de redes, gestão de
 
 Os conhecimentos adquiridos são registrados progressivamente em repositório privado no GitHub, com anotações autorais, análises técnicas e correlação entre conceitos.
 
-> **Última atualização:** 21/11/2026.  
-> O progresso corresponde às informações apresentadas no ambiente acadêmico nessa data. As disciplinas futuras seguem o calendário de liberação da instituição.
+> **Última atualização:** 01/12/2026.  
+> Primeira disciplina concluída com nota 10,0 na avaliação. As disciplinas futuras seguem o calendário de liberação da instituição.
 
 
 ### 🌐 Superior de Tecnologia em Redes de Computadores
